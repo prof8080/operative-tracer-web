@@ -1,0 +1,12 @@
+flask==3.0.0
+flask-cors==4.0.0
+flask-socketio==5.3.5
+python-dotenv==1.0.0
+python-socketio==5.10.0
+requests==2.31.0
+validators==0.22.0
+dnspython==2.4.2
+python-whois==0.8.0
+geoip2==4.7.0
+gunicorn==21.2.0
+eventlet==0.33.3
